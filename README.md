@@ -138,3 +138,19 @@ This project is useful for:
 * Extend to multi-input systems
 
 ---
+## 📊 Diagrams
+
+### 🔹 Block Diagram
+![Block Diagram](images/block_diagram.png)
+
+### 🔹 Membership Functions
+![Membership Functions](images/membership_functions.png)
+
+### 🔹 TS Rules
+![TS Rules](images/rules.png)
+
+### 🔹 Robot Tilt Concept
+![Robot Tilt](images/robot_tilt.png)
+
+### 🔹 Sample Output
+![Output](images/output.png)
